@@ -1,0 +1,20 @@
+{
+  "name": "freqsap",
+  "package": "freqsap",
+  "version": "1.0.0",
+  "title": "مكتبة freqsap للغة APL",
+  "description": "مكتبة freqsap للغة APL. كلمات عربية للغة APL تلف حزمة freqsap.",
+  "entry": "freqsap_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "freqsap"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "freqsap"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-freqsap"
+}
