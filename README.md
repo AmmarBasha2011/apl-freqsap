@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة freqsap للغة APL
 
 مكتبة freqsap للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `freqsap`.
